@@ -35,22 +35,6 @@
           "url": "https://api.uis.unesco.org/api/public/data/indicators?geoUnit=CAF&indicator=CR.MOD.1"
         },
         {
-          "value": 42.91474914550781,
-          "period": "2010",
-          "quality_flag": "enquete",
-          "producer": "UNESCO Institut de statistique (UIS)",
-          "dataset_name": "Taux d'achèvement (primaire, 1er cycle secondaire, 2nd cycle secondaire), les deux sexes (CR.1, CR.2, CR.3)",
-          "url": "https://api.uis.unesco.org/api/public/data/indicators?geoUnit=CAF&indicator=CR.1"
-        },
-        {
-          "value": 25.17000007629395,
-          "period": "2010",
-          "quality_flag": "estime",
-          "producer": "UNESCO Institut de statistique (UIS)",
-          "dataset_name": "Taux d'achèvement (primaire, 1er cycle secondaire, 2nd cycle secondaire), les deux sexes, données modélisées (CR.MOD.1, CR.MOD.2, CR.MOD.3)",
-          "url": "https://api.uis.unesco.org/api/public/data/indicators?geoUnit=CAF&indicator=CR.MOD.1"
-        },
-        {
           "value": 25.72724914550781,
           "period": "2006",
           "quality_flag": "enquete",
@@ -276,10 +260,6 @@
         "value": 25.72724914550781
       },
       {
-        "period": "2010",
-        "value": 42.91474914550781
-      },
-      {
         "period": "2019",
         "value": 27.04540061950684
       }
@@ -390,101 +370,105 @@
         {
           "indicator_id": "taux_scolarisation_net_primaire",
           "latest": {
-            "period": "2012",
-            "value": 62.10514831542969,
+            "period": "2017",
+            "value": 89.78975949,
             "quality_flag": "administratif"
           },
           "series": [
             {
               "period": "1971",
-              "value": 41.30102157592773
+              "value": 41.30102
             },
             {
               "period": "1972",
-              "value": 43.49893951416016
+              "value": 43.49894
             },
             {
               "period": "1973",
-              "value": 45.39469146728516
+              "value": 45.39469
             },
             {
               "period": "1977",
-              "value": 42.18550109863281
+              "value": 42.1855
             },
             {
               "period": "1978",
-              "value": 42.73484039306641
+              "value": 42.73484
             },
             {
               "period": "1981",
-              "value": 50.18886184692383
+              "value": 50.18886
             },
             {
               "period": "1982",
-              "value": 53.58449172973633
+              "value": 53.58449
             },
             {
               "period": "1983",
-              "value": 57.07403945922852
+              "value": 57.07404
             },
             {
               "period": "1986",
-              "value": 63.21735000610352
+              "value": 63.21735
             },
             {
               "period": "1987",
-              "value": 52.91696166992188
+              "value": 52.91696
             },
             {
               "period": "1988",
-              "value": 50.52188110351563
+              "value": 50.52188
             },
             {
               "period": "1989",
-              "value": 50.25603866577148
+              "value": 50.25604
             },
             {
               "period": "1990",
-              "value": 58.40776062011719
+              "value": 58.40776
             },
             {
               "period": "1991",
-              "value": 53.05331039428711
+              "value": 53.05331
             },
             {
               "period": "2005",
-              "value": 42.54558181762695
+              "value": 42.54558
             },
             {
               "period": "2006",
-              "value": 42.74797058105469
+              "value": 42.74797
             },
             {
               "period": "2007",
-              "value": 49.93352127075195
+              "value": 49.93352
             },
             {
               "period": "2008",
-              "value": 58.19178009033203
+              "value": 58.19178
             },
             {
               "period": "2009",
-              "value": 58.48981857299805
+              "value": 58.48982
             },
             {
               "period": "2010",
-              "value": 61.92502975463867
+              "value": 61.92503
             },
             {
               "period": "2011",
-              "value": 59.54299163818359
+              "value": 59.54299
             },
             {
               "period": "2012",
-              "value": 62.10514831542969
+              "value": 62.10515
+            },
+            {
+              "period": "2017",
+              "value": 89.78975949
             }
           ],
-          "lead_sentence": "En 2012, le taux net de scolarisation dans le primaire en République centrafricaine s'établissait à 62,1%.",
+          "lead_sentence": "En 2017, le taux net de scolarisation dans le primaire en République centrafricaine s'établissait à 89,8%.",
           "lead_sentence_template_id": "taux_scolarisation_net_primaire_pays",
           "source": {
             "producer": "UNESCO Institut de statistique (UIS)",
@@ -498,153 +482,157 @@
         {
           "indicator_id": "taux_scolarisation_brut_primaire",
           "latest": {
-            "period": "2016",
-            "value": 96.8125991821289,
+            "period": "2017",
+            "value": 118.4774247,
             "quality_flag": "administratif"
           },
           "series": [
             {
               "period": "1971",
-              "value": 53.77951049804688
+              "value": 53.77951
             },
             {
               "period": "1972",
-              "value": 52.8709716796875
+              "value": 52.87097
             },
             {
               "period": "1973",
-              "value": 56.12878036499023
+              "value": 56.12878
             },
             {
               "period": "1974",
-              "value": 56.41395950317383
+              "value": 56.41396
             },
             {
               "period": "1975",
-              "value": 58.96860122680664
+              "value": 58.9686
             },
             {
               "period": "1976",
-              "value": 58.72499847412109
+              "value": 58.725
             },
             {
               "period": "1977",
-              "value": 61.30345153808594
+              "value": 61.30345
             },
             {
               "period": "1978",
-              "value": 61.65982055664063
+              "value": 61.65982
             },
             {
               "period": "1979",
-              "value": 61.69538879394531
+              "value": 61.69539
             },
             {
               "period": "1980",
-              "value": 62.12615966796875
+              "value": 62.12616
             },
             {
               "period": "1981",
-              "value": 62.95542907714844
+              "value": 62.95543
             },
             {
               "period": "1982",
-              "value": 66.81968688964844
+              "value": 66.81969
             },
             {
               "period": "1983",
-              "value": 70.02423095703125
+              "value": 70.02423
             },
             {
               "period": "1984",
-              "value": 75.16403198242188
+              "value": 75.16403
             },
             {
               "period": "1985",
-              "value": 78.85787200927734
+              "value": 78.85787
             },
             {
               "period": "1986",
-              "value": 78.17089080810547
+              "value": 78.17089
             },
             {
               "period": "1987",
-              "value": 67.70252990722656
+              "value": 67.70253
             },
             {
               "period": "1988",
-              "value": 68.61475372314453
+              "value": 68.61475
             },
             {
               "period": "1989",
-              "value": 68.73835754394531
+              "value": 68.73836
             },
             {
               "period": "1990",
-              "value": 71.35777282714844
+              "value": 71.35777
             },
             {
               "period": "1991",
-              "value": 64.96514129638672
+              "value": 64.96514
             },
             {
               "period": "1992",
-              "value": 56.02481842041016
+              "value": 56.02482
             },
             {
               "period": "2001",
-              "value": 68.3127670288086
+              "value": 68.31277
             },
             {
               "period": "2002",
-              "value": 60.43114852905273
+              "value": 60.43115
             },
             {
               "period": "2003",
-              "value": 59.68717956542969
+              "value": 59.68718
             },
             {
               "period": "2004",
-              "value": 51.28705978393555
+              "value": 51.28706
             },
             {
               "period": "2005",
-              "value": 57.08509063720703
+              "value": 57.08509
             },
             {
               "period": "2006",
-              "value": 56.70103073120117
+              "value": 56.70103
             },
             {
               "period": "2007",
-              "value": 65.55345916748047
+              "value": 65.55346
             },
             {
               "period": "2008",
-              "value": 75.85034942626953
+              "value": 75.85035
             },
             {
               "period": "2009",
-              "value": 77.42991638183594
+              "value": 77.42992
             },
             {
               "period": "2010",
-              "value": 81.2789535522461
+              "value": 81.27895
             },
             {
               "period": "2011",
-              "value": 81.35040283203125
+              "value": 81.3504
             },
             {
               "period": "2012",
-              "value": 81.93150329589844
+              "value": 81.9315
             },
             {
               "period": "2016",
-              "value": 96.8125991821289
+              "value": 96.8126
+            },
+            {
+              "period": "2017",
+              "value": 118.4774247
             }
           ],
-          "lead_sentence": "En 2016, le taux brut de scolarisation dans le primaire en République centrafricaine s'établissait à 96,8%.",
+          "lead_sentence": "En 2017, le taux brut de scolarisation dans le primaire en République centrafricaine s'établissait à 118,5%.",
           "lead_sentence_template_id": "taux_scolarisation_brut_primaire_pays",
           "source": {
             "producer": "UNESCO Institut de statistique (UIS)",
@@ -659,53 +647,53 @@
           "indicator_id": "taux_scolarisation_brut_secondaire_1er_cycle",
           "latest": {
             "period": "2017",
-            "value": 20.71093940734863,
+            "value": 20.71094,
             "quality_flag": "administratif"
           },
           "series": [
             {
               "period": "1991",
-              "value": 15.99234008789063
+              "value": 15.99234
             },
             {
               "period": "1992",
-              "value": 13.04098033905029
+              "value": 13.04098
             },
             {
               "period": "2001",
-              "value": 13.19246006011963
+              "value": 13.19246
             },
             {
               "period": "2002",
-              "value": 13.21870040893555
+              "value": 13.2187
             },
             {
               "period": "2006",
-              "value": 14.20818996429443
+              "value": 14.20819
             },
             {
               "period": "2008",
-              "value": 14.34568023681641
+              "value": 14.34568
             },
             {
               "period": "2009",
-              "value": 15.45201969146729
+              "value": 15.45202
             },
             {
               "period": "2011",
-              "value": 21.09590911865234
+              "value": 21.09591
             },
             {
               "period": "2012",
-              "value": 20.58604049682617
+              "value": 20.58604
             },
             {
               "period": "2016",
-              "value": 17.31715965270996
+              "value": 17.31716
             },
             {
               "period": "2017",
-              "value": 20.71093940734863
+              "value": 20.71094
             }
           ],
           "lead_sentence": "En 2017, le taux brut de scolarisation dans le premier cycle du secondaire en République centrafricaine s'établissait à 20,7%.",
@@ -723,45 +711,45 @@
           "indicator_id": "taux_scolarisation_brut_secondaire_2nd_cycle",
           "latest": {
             "period": "2017",
-            "value": 8.584810256958008,
+            "value": 8.58481,
             "quality_flag": "administratif"
           },
           "series": [
             {
               "period": "1991",
-              "value": 6.943459987640381
+              "value": 6.94346
             },
             {
               "period": "1992",
-              "value": 5.956910133361816
+              "value": 5.95691
             },
             {
               "period": "2001",
-              "value": 7.521759986877441
+              "value": 7.52176
             },
             {
               "period": "2002",
-              "value": 7.531439781188965
+              "value": 7.53144
             },
             {
               "period": "2009",
-              "value": 6.88916015625
+              "value": 6.88916
             },
             {
               "period": "2011",
-              "value": 8.23882007598877
+              "value": 8.23882
             },
             {
               "period": "2012",
-              "value": 8.240530014038086
+              "value": 8.24053
             },
             {
               "period": "2016",
-              "value": 8.86497974395752
+              "value": 8.86498
             },
             {
               "period": "2017",
-              "value": 8.584810256958008
+              "value": 8.58481
             }
           ],
           "lead_sentence": "En 2017, le taux brut de scolarisation dans le second cycle du secondaire en République centrafricaine s'établissait à 8,6%.",
@@ -921,81 +909,81 @@
           "indicator_id": "taux_redoublement_primaire",
           "latest": {
             "period": "2011",
-            "value": 23.21821975708008,
+            "value": 23.21822,
             "quality_flag": "administratif"
           },
           "series": [
             {
               "period": "1971",
-              "value": 27.88599014282227
+              "value": 27.88599
             },
             {
               "period": "1973",
-              "value": 33.31114959716797
+              "value": 33.31115
             },
             {
               "period": "1975",
-              "value": 36.21015167236328
+              "value": 36.21015
             },
             {
               "period": "1976",
-              "value": 33.72140884399414
+              "value": 33.72141
             },
             {
               "period": "1980",
-              "value": 35.49517059326172
+              "value": 35.49517
             },
             {
               "period": "1981",
-              "value": 36.65333938598633
+              "value": 36.65334
             },
             {
               "period": "1982",
-              "value": 36.84077072143555
+              "value": 36.84077
             },
             {
               "period": "1986",
-              "value": 30.94886016845703
+              "value": 30.94886
             },
             {
               "period": "1987",
-              "value": 36.30656814575195
+              "value": 36.30657
             },
             {
               "period": "1988",
-              "value": 35.16490173339844
+              "value": 35.1649
             },
             {
               "period": "1990",
-              "value": 30.19610023498535
+              "value": 30.1961
             },
             {
               "period": "1991",
-              "value": 33.53112030029297
+              "value": 33.53112
             },
             {
               "period": "2003",
-              "value": 26.72113990783691
+              "value": 26.72114
             },
             {
               "period": "2005",
-              "value": 28.61771011352539
+              "value": 28.61771
             },
             {
               "period": "2008",
-              "value": 24.78128051757813
+              "value": 24.78128
             },
             {
               "period": "2009",
-              "value": 21.6672306060791
+              "value": 21.66723
             },
             {
               "period": "2010",
-              "value": 23.00481986999512
+              "value": 23.00482
             },
             {
               "period": "2011",
-              "value": 23.21821975708008
+              "value": 23.21822
             }
           ],
           "lead_sentence": "En 2011, le taux de redoublement dans le primaire en République centrafricaine s'établissait à 23,2%.",
@@ -1013,73 +1001,73 @@
           "indicator_id": "taux_survie_primaire",
           "latest": {
             "period": "2011",
-            "value": 46.55628967285156,
+            "value": 46.55629,
             "quality_flag": "administratif"
           },
           "series": [
             {
               "period": "1971",
-              "value": 29.87431907653809
+              "value": 29.87432
             },
             {
               "period": "1973",
-              "value": 44.29169082641602
+              "value": 44.29169
             },
             {
               "period": "1975",
-              "value": 49.89739990234375
+              "value": 49.8974
             },
             {
               "period": "1976",
-              "value": 55.66487884521484
+              "value": 55.66488
             },
             {
               "period": "1980",
-              "value": 40.86925888061523
+              "value": 40.86926
             },
             {
               "period": "1981",
-              "value": 55.20932006835938
+              "value": 55.20932
             },
             {
               "period": "1982",
-              "value": 47.98012161254883
+              "value": 47.98012
             },
             {
               "period": "1986",
-              "value": 17.13858032226563
+              "value": 17.13858
             },
             {
               "period": "1987",
-              "value": 58.60385894775391
+              "value": 58.60386
             },
             {
               "period": "1988",
-              "value": 50.73912048339844
+              "value": 50.73912
             },
             {
               "period": "1990",
-              "value": 28.37822914123535
+              "value": 28.37823
             },
             {
               "period": "1991",
-              "value": 16.36006927490234
+              "value": 16.36007
             },
             {
               "period": "2008",
-              "value": 46.4432487487793
+              "value": 46.44325
             },
             {
               "period": "2009",
-              "value": 46.89445114135742
+              "value": 46.89445
             },
             {
               "period": "2010",
-              "value": 46.47282028198242
+              "value": 46.47282
             },
             {
               "period": "2011",
-              "value": 46.55628967285156
+              "value": 46.55629
             }
           ],
           "lead_sentence": "En 2011, le taux de survie jusqu'à la dernière année du primaire en République centrafricaine s'établissait à 46,6%.",
@@ -1096,21 +1084,37 @@
         {
           "indicator_id": "taux_non_scolarisation_primaire",
           "latest": {
-            "period": "2012",
-            "value": 37.89485168457031,
+            "period": "2017",
+            "value": 10.21024051,
             "quality_flag": "administratif"
           },
           "national": {
             "headline": {
-              "value": 37.89485168457031,
-              "period": "2012",
+              "value": 10.21024051,
+              "period": "2017",
               "quality_flag": "administratif",
               "producer": "UNESCO Institut de statistique (UIS)",
               "dataset_name": "Indicateurs de scolarisation et de rétention scolaire (taux brut/net de scolarisation, redoublement, survie, non-scolarisation), les deux sexes"
             },
-            "spread_pct": 6.4,
-            "spread_vs_period": "2012",
+            "spread_pct": 77.6,
+            "spread_vs_period": "2017",
             "all_sources": [
+              {
+                "value": 10.21024051,
+                "period": "2017",
+                "quality_flag": "administratif",
+                "producer": "UNESCO Institut de statistique (UIS)",
+                "dataset_name": "Indicateurs de scolarisation et de rétention scolaire (taux brut/net de scolarisation, redoublement, survie, non-scolarisation), les deux sexes",
+                "url": "https://api.uis.unesco.org/api/public/data/indicators?geoUnit=CAF&indicator=GER.1"
+              },
+              {
+                "value": 45.5,
+                "period": "2017",
+                "quality_flag": "estime",
+                "producer": "UNESCO Institut de statistique (UIS)",
+                "dataset_name": "Taux de non-scolarisation (primaire, 1er cycle secondaire, 2nd cycle secondaire), les deux sexes, données modélisées (ROFST.MOD.1, ROFST.MOD.2, ROFST.MOD.3)",
+                "url": "https://api.uis.unesco.org/api/public/data/indicators?geoUnit=CAF&indicator=ROFST.MOD.1"
+              },
               {
                 "value": 37.89485168457031,
                 "period": "2012",
@@ -1547,9 +1551,13 @@
             {
               "period": "2012",
               "value": 37.89485168457031
+            },
+            {
+              "period": "2017",
+              "value": 10.21024051
             }
           ],
-          "lead_sentence": "En 2012, 37,9% des enfants d'âge du primaire n'étaient pas scolarisés en République centrafricaine, selon la dernière donnée administrative disponible.",
+          "lead_sentence": "En 2017, 10,2% des enfants d'âge du primaire n'étaient pas scolarisés en République centrafricaine, selon la dernière donnée administrative disponible.",
           "lead_sentence_template_id": "taux_non_scolarisation_primaire_pays_administratif",
           "source": {
             "producer": "UNESCO Institut de statistique (UIS)",
@@ -1569,21 +1577,37 @@
         {
           "indicator_id": "taux_non_scolarisation_secondaire_1er_cycle",
           "latest": {
-            "period": "2012",
-            "value": 60.14358139038086,
+            "period": "2017",
+            "value": 55.49146414,
             "quality_flag": "administratif"
           },
           "national": {
             "headline": {
-              "value": 60.14358139038086,
-              "period": "2012",
+              "value": 55.49146414,
+              "period": "2017",
               "quality_flag": "administratif",
               "producer": "UNESCO Institut de statistique (UIS)",
               "dataset_name": "Indicateurs de scolarisation et de rétention scolaire (taux brut/net de scolarisation, redoublement, survie, non-scolarisation), les deux sexes"
             },
-            "spread_pct": 7.4,
-            "spread_vs_period": "2012",
+            "spread_pct": 15.4,
+            "spread_vs_period": "2017",
             "all_sources": [
+              {
+                "value": 55.49146414,
+                "period": "2017",
+                "quality_flag": "administratif",
+                "producer": "UNESCO Institut de statistique (UIS)",
+                "dataset_name": "Indicateurs de scolarisation et de rétention scolaire (taux brut/net de scolarisation, redoublement, survie, non-scolarisation), les deux sexes",
+                "url": "https://api.uis.unesco.org/api/public/data/indicators?geoUnit=CAF&indicator=GER.1"
+              },
+              {
+                "value": 48.09999847412109,
+                "period": "2017",
+                "quality_flag": "estime",
+                "producer": "UNESCO Institut de statistique (UIS)",
+                "dataset_name": "Taux de non-scolarisation (primaire, 1er cycle secondaire, 2nd cycle secondaire), les deux sexes, données modélisées (ROFST.MOD.1, ROFST.MOD.2, ROFST.MOD.3)",
+                "url": "https://api.uis.unesco.org/api/public/data/indicators?geoUnit=CAF&indicator=ROFST.MOD.1"
+              },
               {
                 "value": 60.14358139038086,
                 "period": "2012",
@@ -1788,9 +1812,13 @@
             {
               "period": "2012",
               "value": 60.14358139038086
+            },
+            {
+              "period": "2017",
+              "value": 55.49146414
             }
           ],
-          "lead_sentence": "En 2012, 60,1% des adolescents d'âge du premier cycle du secondaire n'étaient pas scolarisés en République centrafricaine, selon la dernière donnée administrative disponible.",
+          "lead_sentence": "En 2017, 55,5% des adolescents d'âge du premier cycle du secondaire n'étaient pas scolarisés en République centrafricaine, selon la dernière donnée administrative disponible.",
           "lead_sentence_template_id": "taux_non_scolarisation_secondaire_1er_cycle_pays_administratif",
           "source": {
             "producer": "UNESCO Institut de statistique (UIS)",
@@ -1810,21 +1838,37 @@
         {
           "indicator_id": "taux_non_scolarisation_secondaire_2nd_cycle",
           "latest": {
-            "period": "2012",
-            "value": 85.9157485961914,
+            "period": "2017",
+            "value": 82.60720373,
             "quality_flag": "administratif"
           },
           "national": {
             "headline": {
-              "value": 85.9157485961914,
-              "period": "2012",
+              "value": 82.60720373,
+              "period": "2017",
               "quality_flag": "administratif",
               "producer": "UNESCO Institut de statistique (UIS)",
               "dataset_name": "Indicateurs de scolarisation et de rétention scolaire (taux brut/net de scolarisation, redoublement, survie, non-scolarisation), les deux sexes"
             },
-            "spread_pct": 5.3,
-            "spread_vs_period": "2012",
+            "spread_pct": 10.0,
+            "spread_vs_period": "2017",
             "all_sources": [
+              {
+                "value": 82.60720373,
+                "period": "2017",
+                "quality_flag": "administratif",
+                "producer": "UNESCO Institut de statistique (UIS)",
+                "dataset_name": "Indicateurs de scolarisation et de rétention scolaire (taux brut/net de scolarisation, redoublement, survie, non-scolarisation), les deux sexes",
+                "url": "https://api.uis.unesco.org/api/public/data/indicators?geoUnit=CAF&indicator=GER.1"
+              },
+              {
+                "value": 75.0999984741211,
+                "period": "2017",
+                "quality_flag": "estime",
+                "producer": "UNESCO Institut de statistique (UIS)",
+                "dataset_name": "Taux de non-scolarisation (primaire, 1er cycle secondaire, 2nd cycle secondaire), les deux sexes, données modélisées (ROFST.MOD.1, ROFST.MOD.2, ROFST.MOD.3)",
+                "url": "https://api.uis.unesco.org/api/public/data/indicators?geoUnit=CAF&indicator=ROFST.MOD.1"
+              },
               {
                 "value": 85.9157485961914,
                 "period": "2012",
@@ -1993,9 +2037,13 @@
             {
               "period": "2012",
               "value": 85.9157485961914
+            },
+            {
+              "period": "2017",
+              "value": 82.60720373
             }
           ],
-          "lead_sentence": "En 2012, 85,9% des jeunes d'âge du second cycle du secondaire n'étaient pas scolarisés en République centrafricaine, selon la dernière donnée administrative disponible.",
+          "lead_sentence": "En 2017, 82,6% des jeunes d'âge du second cycle du secondaire n'étaient pas scolarisés en République centrafricaine, selon la dernière donnée administrative disponible.",
           "lead_sentence_template_id": "taux_non_scolarisation_secondaire_2nd_cycle_pays_administratif",
           "source": {
             "producer": "UNESCO Institut de statistique (UIS)",
@@ -2047,22 +2095,6 @@
               {
                 "value": 29.21999931335449,
                 "period": "2019",
-                "quality_flag": "estime",
-                "producer": "UNESCO Institut de statistique (UIS)",
-                "dataset_name": "Taux d'achèvement (primaire, 1er cycle secondaire, 2nd cycle secondaire), les deux sexes, données modélisées (CR.MOD.1, CR.MOD.2, CR.MOD.3)",
-                "url": "https://api.uis.unesco.org/api/public/data/indicators?geoUnit=CAF&indicator=CR.MOD.1"
-              },
-              {
-                "value": 42.91474914550781,
-                "period": "2010",
-                "quality_flag": "enquete",
-                "producer": "UNESCO Institut de statistique (UIS)",
-                "dataset_name": "Taux d'achèvement (primaire, 1er cycle secondaire, 2nd cycle secondaire), les deux sexes (CR.1, CR.2, CR.3)",
-                "url": "https://api.uis.unesco.org/api/public/data/indicators?geoUnit=CAF&indicator=CR.1"
-              },
-              {
-                "value": 25.17000007629395,
-                "period": "2010",
                 "quality_flag": "estime",
                 "producer": "UNESCO Institut de statistique (UIS)",
                 "dataset_name": "Taux d'achèvement (primaire, 1er cycle secondaire, 2nd cycle secondaire), les deux sexes, données modélisées (CR.MOD.1, CR.MOD.2, CR.MOD.3)",
@@ -2292,10 +2324,6 @@
             {
               "period": "2006",
               "value": 25.72724914550781
-            },
-            {
-              "period": "2010",
-              "value": 42.91474914550781
             },
             {
               "period": "2019",
